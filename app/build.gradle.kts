@@ -10,7 +10,7 @@ android {
 
     defaultConfig {
         applicationId = "com.pokslots.austn.bxtvn"
-        minSdk = 24
+        minSdk = 26
         targetSdk = 37
         versionCode = 10
         versionName = "1.0"
