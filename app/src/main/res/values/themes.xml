@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.PokSlots" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#111024</item>
+        <item name="android:colorAccent">#CAB1FC</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:statusBarColor">#111024</item>
+        <item name="android:navigationBarColor">#111024</item>
+    </style>
+</resources>
